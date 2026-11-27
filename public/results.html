@@ -30,14 +30,12 @@
         /* Mencegah baris tabel terpotong saat generate PDF */
         tr { page-break-inside: avoid; }
         
-        /* Styling Tabel */
         .report-table { width: 100%; border-collapse: collapse; font-size: 12px; }
         .report-table th { background-color: #f1f5f9; color: #475569; font-weight: 700; text-transform: uppercase; padding: 12px; text-align: left; border-bottom: 2px solid #e2e8f0; }
         .report-table td { padding: 12px; border-bottom: 1px solid #e2e8f0; vertical-align: top; color: #334155; }
         .report-table tr:last-child td { border-bottom: none; }
         .report-table tr:nth-child(even) { background-color: #f8fafc; }
 
-        /* Styling Gambar agar tidak gepeng di PDF */
         .img-contain {
             width: auto;
             max-width: 120px;
